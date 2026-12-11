@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kumo Petshop Jakarta Barat — Kebutuhan & Grooming Kucing Anjing</title>
+<meta name="description" content="Kumo Petshop di Jakarta Barat menyediakan makanan, camilan, mainan, aksesori, perlengkapan kebersihan, serta layanan grooming ramah untuk kucing dan anjing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap">
+<style>
+:root{
+  --bg:#eef6f0;--card:#ffffff;--ink:#1f2937;--muted:#52606d;--line:#cde3d3;
+  --or:#ff7a59;--onor:#ffffff;--bl:#e5dcff;--soft:#d8f0e0;--wa:#25D366;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px)
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#15201c;--card:#1f2e28;--ink:#f2fbf5;--muted:#b4c8bc;--line:#2f453c;--bl:#372f52;--soft:#233830;color-scheme:dark
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15201c;--card:#1f2e28;--ink:#f2fbf5;--muted:#b4c8bc;--line:#2f453c;--bl:#372f52;--soft:#233830;color-scheme:dark
+}
+html{scroll-padding-top:80px;height:100%;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,Arial,sans-serif;display:flex;flex-direction:column}
+main{flex:1}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3,.logo{font-family:"Baloo 2",Nunito,system-ui,sans-serif;font-weight:800;line-height:1.15;margin:0}
+h1{font-size:clamp(2.3rem,6.5vw,4rem)}
+h2{font-size:clamp(1.75rem,4.5vw,2.5rem);margin-bottom:8px}
+h3{font-size:1.25rem}
+p{margin:0 0 12px}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* Header & Navigation */
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:2px solid var(--line)}
+.in{display:flex;align-items:center;gap:10px;min-height:72px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font-size:1.55rem;text-decoration:none;margin-right:auto}
+.logo svg{width:32px;height:32px;color:var(--or)}
+nav.menu{display:flex;align-items:center;gap:4px}
+nav.menu a:not(.btn){padding:8px 14px;border-radius:99px;text-decoration:none;font-weight:700;transition:background .2s,transform .2s}
+nav.menu a:not(.btn):hover{background:var(--soft);transform:translateY(-2px)}
+nav.menu a[aria-current="page"]{background:var(--bl)}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:1.2rem;cursor:pointer;display:grid;place-items:center;transition:transform .15s}
+.icon-btn:hover{transform:translateY(-2px);border-color:var(--ink)}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:1.35rem;cursor:pointer}
+.mcta{display:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 24px;border-radius:99px;border:2px solid var(--ink);background:var(--or);color:var(--onor);font:700 1rem Nunito,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 7px 0 var(--ink)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.bl{background:var(--bl);color:var(--ink)}
+.btn.sm{min-height:42px;padding:8px 16px;font-size:.92rem}
+
+@media(max-width:920px){
+  .burger{display:grid;place-items:center}
+  .hd .cta-desk{display:none}
+  nav.menu{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;padding:8px 0 16px;gap:6px}
+  nav.menu.open{display:flex}
+  .mcta{display:inline-flex;margin-top:6px}
+}
+
+/* Sections & Hero */
+.page[hidden]{display:none}
+.sec{padding:52px 0}
+.lead{color:var(--muted);max-width:58ch}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:40px 0 56px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:28px 0 40px}}
+.badge-hero{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:99px;background:var(--soft);border:2px solid var(--line);font-weight:700;font-size:.9rem;margin-bottom:14px}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+
+.photo{aspect-ratio:1/1;max-width:420px;width:100%;margin-left:auto;background:var(--bl);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--or);border-radius:58% 42% 55% 45%/48% 58% 42% 52%;position:relative;overflow:hidden;display:grid;place-items:center}
+.photo .pets{display:flex;align-items:flex-end;width:90%}
+.photo .pets svg{width:52%;height:auto}
+.photo .pets svg+svg{margin-left:-6%}
+@media(max-width:800px){.photo{margin:12px auto 0;max-width:300px}}
+.paw{position:absolute;width:42px;height:42px;color:var(--or);opacity:.55;pointer-events:none}
+
+/* Grids & Cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:18px;margin-top:22px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 12px;border-radius:28px 28px 40px 28px;border:2px solid var(--ink);background:var(--soft);color:var(--ink);font:800 1.15rem "Baloo 2",sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 0 var(--ink)}
+.tile:nth-child(even){background:var(--bl);border-radius:28px 40px 28px 28px}
+.tile:hover{transform:translateY(-4px) rotate(-1.5deg)}
+.tile span{font-size:2.4rem;line-height:1}
+.cats{grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}
+
+.card{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:16px;display:flex;flex-direction:column;gap:8px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-5px);border-color:var(--ink)}
+.pic{aspect-ratio:4/3;border-radius:20px;background:var(--bl);display:grid;place-items:center;font-size:3.6rem;overflow:hidden;position:relative}
+.card:nth-child(even) .pic{background:var(--soft)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{padding:2px 11px;border-radius:99px;background:var(--soft);font-size:.82rem;font-weight:700}
+.desc-sm{color:var(--muted);font-size:.92rem;margin:0;line-height:1.45}
+.price{font:800 1.25rem "Baloo 2",sans-serif;margin:2px 0 4px;color:var(--ink)}
+.card .btn{margin-top:auto}
+
+/* Filters & Search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:20px 0 8px}
+.search-box{position:relative;flex:1 1 260px;max-width:360px}
+.search-box input{padding-left:40px}
+.search-box span{position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{min-height:40px;padding:6px 16px;border-radius:99px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:700 .95rem Nunito,sans-serif;cursor:pointer;transition:background .15s}
+.chip[aria-pressed="true"]{background:var(--or);color:var(--onor)}
+.chip.pet[aria-pressed="true"]{background:var(--bl);color:var(--ink)}
+.empty-state{grid-column:1/-1;text-align:center;padding:40px 20px;background:var(--card);border:2px dashed var(--line);border-radius:28px}
+
+/* Feature Bands & FAQ */
+.band{background:var(--soft);border-radius:44px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:22px}
+.feat div{background:var(--card);border-radius:24px;padding:22px;border:2px solid var(--line)}
+.feat b{font:800 1.18rem "Baloo 2",sans-serif;display:block;margin-bottom:4px}
+details{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:4px 18px;margin-top:10px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px}
+details p{color:var(--muted)}
+
+/* Info & Forms */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+.info div{background:var(--bl);border-radius:28px;padding:22px;border:2px solid var(--ink)}
+.info b{font:800 1.15rem "Baloo 2",sans-serif;display:block;margin-bottom:4px}
+.form-card{background:var(--card);border:2px solid var(--ink);border-radius:32px;padding:28px;max-width:560px;margin-top:20px;box-shadow:0 6px 0 var(--ink)}
+form{display:grid;gap:14px}
+label{font-weight:700;display:block;margin-bottom:4px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:2px solid var(--ink);border-radius:16px;background:var(--bg);color:var(--ink);font:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.two{grid-template-columns:1fr}.form-card{padding:20px}}
+
+/* Floating WA & Footer */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:25;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:99px;background:var(--wa);color:#112b1a;font-weight:800;text-decoration:none;border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink);transition:transform .15s}
+.wa-float:hover{transform:translateY(-3px)}
+footer{padding:32px 0 44px;border-top:2px solid var(--line);color:var(--muted);font-size:.95rem;margin-top:40px}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 100 100"><g fill="currentColor"><ellipse cx="50" cy="66" rx="23" ry="19"/><ellipse cx="21" cy="42" rx="8" ry="11"/><ellipse cx="40" cy="26" rx="8" ry="12"/><ellipse cx="60" cy="26" rx="8" ry="12"/><ellipse cx="79" cy="42" rx="8" ry="11"/></g></symbol>
+  <symbol id="cat" viewBox="0 0 120 120"><path d="M20 52 26 10 56 32Z" fill="#ffb27a"/><path d="M100 52 94 10 64 32Z" fill="#ffb27a"/><path d="M28 44 30 22 44 33Z M92 44 90 22 76 33Z" fill="#f59ab0"/><ellipse cx="60" cy="70" rx="46" ry="40" fill="#ffd2a6"/><circle cx="42" cy="66" r="5.5" fill="#2a2740"/><circle cx="78" cy="66" r="5.5" fill="#2a2740"/><path d="M54 77h12l-6 7z" fill="#e8798f"/><path d="M60 84q-6 9-13 4M60 84q6 9 13 4" stroke="#2a2740" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M16 78l20 3M16 90l20-4M104 78l-20 3M104 90l-20-4" stroke="#2a2740" stroke-width="2.5" stroke-linecap="round"/></symbol>
+  <symbol id="dog" viewBox="0 0 120 120"><ellipse cx="20" cy="62" rx="15" ry="32" fill="#b9835a" transform="rotate(12 20 62)"/><ellipse cx="100" cy="62" rx="15" ry="32" fill="#b9835a" transform="rotate(-12 100 62)"/><ellipse cx="60" cy="62" rx="40" ry="42" fill="#f3d6ad"/><ellipse cx="60" cy="84" rx="24" ry="17" fill="#fff1dd"/><circle cx="44" cy="56" r="5.5" fill="#2a2740"/><circle cx="76" cy="56" r="5.5" fill="#2a2740"/><ellipse cx="60" cy="74" rx="9" ry="6.5" fill="#2a2740"/><path d="M54 90h12v9a6 6 0 0 1-12 0z" fill="#f28ba0"/><path d="M60 80v10" stroke="#2a2740" stroke-width="3"/></symbol>
+</svg>
+
+<header class="hd">
+  <div class="w in">
+    <a class="logo" href="#beranda"><svg aria-hidden="true"><use href="#paw"/></svg>Kumo Petshop</a>
+    <nav class="menu" id="menu" aria-label="Menu utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#produk">Produk</a>
+      <a href="#grooming">Grooming</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#kontak">Kontak</a>
+      <a class="btn sm mcta" href="#grooming">Booking Grooming</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Ganti mode tampilan" title="Ganti Tema Terang/Gelap">🌙</button>
+      <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- BERANDA -->
+  <section id="beranda" class="page">
+    <div class="w hero">
+      <div>
+        <span class="badge-hero">📍 Petshop & Grooming Jakarta Barat</span>
+        <h1>Kebutuhan Si Gemas, Semua Ada di Sini</h1>
+        <p class="lead" style="margin-top:16px">Dari makanan bernutrisi, mainan seru, sampai layanan grooming lembut untuk kucing dan anjing kesayanganmu. Cek katalog atau booking jadwal langsung lewat WhatsApp.</p>
+        <div class="row">
+          <a class="btn" href="#produk">Lihat Produk</a>
+          <a class="btn bl" href="#grooming">Booking Grooming</a>
+        </div>
+      </div>
+      <div class="photo">
+        <svg class="paw" style="top:10%;left:8%" aria-hidden="true"><use href="#paw"/></svg>
+        <svg class="paw" style="bottom:8%;right:10%" aria-hidden="true"><use href="#paw"/></svg>
+        <div class="pets" role="img" aria-label="Ilustrasi maskot kucing dan anjing Kumo Petshop">
+          <svg viewBox="0 0 120 120"><use href="#cat"/></svg>
+          <svg viewBox="0 0 120 120"><use href="#dog"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="w">
+      <h2>Cari apa hari ini?</h2>
+      <p class="lead">Pilih kategori untuk langsung melihat pilihan produk kami.</p>
+      <div class="grid cats" id="cats"></div>
+    </div>
+
+    <div class="w sec">
+      <h2>Produk pilihan</h2>
+      <p class="lead">Favorit pelanggan kami minggu ini. Klik tombol untuk cek stok atau pesan via WhatsApp.</p>
+      <div class="grid" id="featp"></div>
+      <div class="row"><a class="btn bl" href="#produk">Lihat semua produk →</a></div>
+    </div>
+
+    <div class="w">
+      <div class="band">
+        <div class="w sec">
+          <h2>Layanan grooming</h2>
+          <p class="lead">Biar si bulu bersih, wangi, bebas kutu, dan nyaman seharian. Pilih paket sesuai kebutuhan anabulmu.</p>
+          <div class="grid" id="pk1"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="w sec">
+      <h2>Kenapa Kumo Petshop?</h2>
+      <div class="feat">
+        <div><b>🏠 Satu tempat, lengkap</b>Kebutuhan harian, vitamin, dan perawatan grooming ada di satu lokasi di Jakarta Barat.</div>
+        <div><b>🐾 Khusus kucing & anjing</b>Produk dikurasi khusus untuk kenyamanan serta kesehatan dua sahabat terbaikmu.</div>
+        <div><b>💬 Konsultasi santai</b>Bingung pilih pakan atau ukuran aksesori? Tanya admin kami langsung lewat WhatsApp.</div>
+        <div><b>📅 Booking anti antre</b>Pilih paket dan tanggal kedatangan dari rumah, datang tinggal perawatan.</div>
+      </div>
+    </div>
+
+    <div class="w">
+      <div class="band">
+        <div class="w sec">
+          <h2>Pertanyaan yang sering muncul</h2>
+          <details><summary>Apakah bisa pesan antar (delivery) area Jakarta?</summary><p>Bisa! Untuk area Jakarta dan sekitarnya, pesanan bisa dikirim menggunakan kurir instan (GoSend/GrabExpress) setelah konfirmasi stok via WhatsApp.</p></details>
+          <details><summary>Bagaimana cara booking grooming?</summary><p>Buka menu Grooming, pilih paket yang diinginkan, isi form singkat berisi nama hewan dan tanggal, lalu kirim langsung ke WhatsApp admin kami.</p></details>
+          <details><summary>Apakah ada syarat khusus sebelum grooming?</summary><p>Pastikan anabul dalam kondisi sehat (tidak sedang demam/lemas) dan sudah divaksin dasar untuk keamanan bersama di ruang perawatan.</p></details>
+          <details><summary>Kapan jam operasional toko?</summary><p data-cfg="jam"></p></details>
+        </div>
+      </div>
+    </div>
+
+    <div class="w sec">
+      <h2>Mampir atau chat kami</h2>
+      <div class="info">
+        <div><b>📍 Alamat Toko</b><span data-cfg="alamat"></span><br><a class="btn sm bl" style="margin-top:12px" data-cfg-href="maps" target="_blank" rel="noopener">Buka Google Maps</a></div>
+        <div><b>🕒 Jam Buka</b><span data-cfg="jam"></span></div>
+        <div><b>📱 WhatsApp Admin</b><span data-cfg="washow"></span><br><a class="btn sm" style="margin-top:12px" data-wa="Halo Kumo Petshop Jakarta Barat, aku mau tanya seputar produk/grooming." target="_blank" rel="noopener">Chat sekarang</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK -->
+  <section id="produk" class="page" hidden>
+    <div class="w sec">
+      <h1 style="font-size:clamp(2.2rem,6vw,3.4rem)">Katalog Produk</h1>
+      <p class="lead" style="margin-top:10px">Filter berdasarkan kategori atau jenis hewan, lalu klik tombol WhatsApp untuk pemesanan.</p>
+      
+      <div class="filter-bar">
+        <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="Cari makanan, pasir, mainan..." aria-label="Cari produk">
+        </div>
+      </div>
+
+      <div class="chips" id="petChips" role="group" aria-label="Filter jenis hewan"></div>
+      <div class="grid" id="plist"></div>
+    </div>
+  </section>
+
+  <!-- GROOMING -->
+  <section id="grooming" class="page" hidden>
+    <div class="w sec">
+      <h1 style="font-size:clamp(2.2rem,6vw,3.4rem)">Layanan Grooming</h1>
+      <p class="lead" style="margin-top:10px">Ditangani oleh groomer penyayang hewan dengan sampo lembut yang aman untuk kulit sensitif.</p>
+      <div class="grid" id="pk2"></div>
+
+      <h2 style="margin-top:48px" id="form-booking-title">Booking Jadwal Grooming</h2>
+      <p class="lead">Isi detail singkat di bawah ini, lalu otomatis terhubung ke WhatsApp admin untuk konfirmasi jam.</p>
+      <div class="form-card">
+        <form id="fb">
+          <div class="two">
+            <div>
+              <label for="jh">Jenis hewan</label>
+              <select id="jh"><option>Kucing</option><option>Anjing</option></select>
+            </div>
+            <div>
+              <label for="nh">Nama hewan</label>
+              <input id="nh" placeholder="Contoh: Mochi" required>
+            </div>
+          </div>
+          <div class="two">
+            <div>
+              <label for="pp">Paket layanan</label>
+              <select id="pp"></select>
+            </div>
+            <div>
+              <label for="tg">Tanggal kedatangan</label>
+              <input id="tg" type="date" required>
+            </div>
+          </div>
+          <div>
+            <label for="catatan">Catatan khusus (opsional)</label>
+            <input id="catatan" placeholder="Contoh: Bulu agak kusut di bagian ekor / agak pemalu">
+          </div>
+          <button class="btn" type="submit">Kirim Booking ke WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENTANG KAMI -->
+  <section id="tentang" class="page" hidden>
+    <div class="w sec">
+      <h1 style="font-size:clamp(2.2rem,6vw,3.4rem)">Tentang Kumo Petshop</h1>
+      <p class="lead" style="margin-top:14px">Kumo Petshop berdiri di Jakarta Barat sejak 2022 dari kecintaan kami merawat kucing dan anjing rumahan. Kami percaya setiap anabul berhak mendapatkan nutrisi terbaik dan perawatan yang penuh kesabaran.</p>
+      <p class="lead">Di toko kami, kamu tidak hanya berbelanja kebutuhan harian, tetapi juga bisa berdiskusi santai dengan tim kami mengenai pakan yang cocok, perawatan bulu, hingga perlengkapan bermain yang aman.</p>
+      <div class="feat" style="margin-top:32px">
+        <div><b>🐾 Fokus Kucing & Anjing</b>Stok produk selalu segar dengan tanggal kedaluwarsa yang terpantau ketat.</div>
+        <div><b>🧼 Grooming Tanpa Stres</b>Ruang perawatan bersih, ber-AC, dan tanpa penggunaan alat pengering bising berlebihan.</div>
+        <div><b>💛 Pelayanan Ramah</b>Konsultasi terbuka baik langsung di toko maupun lewat WhatsApp.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak" class="page" hidden>
+    <div class="w sec">
+      <h1 style="font-size:clamp(2.2rem,6vw,3.4rem)">Hubungi Kami</h1>
+      <p class="lead" style="margin-top:10px">Punya pertanyaan seputar stok produk atau konsultasi grooming? Kirim pesan kapan saja.</p>
+      <div class="info">
+        <div><b>📍 Alamat</b><span data-cfg="alamat"></span></div>
+        <div><b>🕒 Jam Buka</b><span data-cfg="jam"></span></div>
+        <div><b>📱 WhatsApp</b><span data-cfg="washow"></span></div>
+      </div>
+      <h2 style="margin-top:44px">Kirim Pesan Cepat</h2>
+      <div class="form-card">
+        <form id="fk">
+          <div>
+            <label for="kn">Nama kamu</label>
+            <input id="kn" placeholder="Masukkan namamu" required>
+          </div>
+          <div>
+            <label for="kp">Pesan atau pertanyaan</label>
+            <textarea id="kp" rows="4" placeholder="Tulis produk yang dicari atau pertanyaanmu..." required></textarea>
+          </div>
+          <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<a class="wa-float" data-wa="Halo Kumo Petshop Jakarta Barat, aku mau tanya-tanya nih." target="_blank" rel="noopener" aria-label="Chat WhatsApp Kumo Petshop">
+  💬 Chat WhatsApp
+</a>
+
+<footer>
+  <div class="w foot-in">
+    <span>© <span id="yr"></span> <strong>Kumo Petshop Jakarta Barat</strong>. Dibuat dengan cinta untuk si bulu.</span>
+    <span data-cfg="alamat"></span>
+  </div>
+</footer>
+
+<script>
+/* KONFIGURASI TOKO — Edit nomor WA, alamat, dan jam buka di sini */
+const CFG = {
+  wa: "6285896253859",
+  washow: "+62 858-9625-3859",
+  alamat: "Jl. Panjang No. 45, Kebon Jeruk, Kota Jakarta Barat 11530",
+  jam: "Setiap Hari (Senin – Minggu), Pukul 09.00 – 20.30 WIB",
+  maps: "https://maps.google.com/?q=Jl.+Panjang+Kebon+Jeruk+Jakarta+Barat"
+};
+
+const P = [
+  {n:"Makanan Kering Kucing Salmon 1kg", k:"Makanan", u:"Kucing", e:"🥣", h:"Rp 68.000", d:"Kaya omega-3 untuk bulu lembut dan pencernaan sehat.", f:1},
+  {n:"Makanan Basah Anjing Daging Sapi 400g", k:"Makanan", u:"Anjing", e:"🍖", h:"Rp 32.000", d:"Tekstur lembut dengan potongan daging asli tanpa pengawet."},
+  {n:"Camilan Stik Dental Anjing", k:"Camilan", u:"Anjing", e:"🦴", h:"Rp 28.000", d:"Membantu membersihkan karang gigi sekaligus camilan sehat.", f:1},
+  {n:"Camilan Krim Kucing Tuna (Isi 4)", k:"Camilan", u:"Kucing", e:"🐟", h:"Rp 22.000", d:"Snack lumer favorit kucing untuk bonding atau campuran vitamin."},
+  {n:"Bola Lonceng Rajut Interaktif", k:"Mainan", u:"Kucing", e:"🧶", h:"Rp 18.000", d:"Ringan dan berbunyi lembut untuk melatih insting berburu.", f:1},
+  {n:"Mainan Tali Tarik Katun Kuat", k:"Mainan", u:"Anjing", e:"🧸", h:"Rp 35.000", d:"Serat katun tebal tahan gigitan untuk bermain tug-of-war."},
+  {n:"Kalung Pastel + Custom Name Tag", k:"Aksesori", u:"Kucing & Anjing", e:"🎀", h:"Rp 45.000", d:"Bahan nilon lembut anti iritasi lengkap dengan ukiran nama.", f:1},
+  {n:"Mangkuk Makan Keramik Anti Semut", k:"Aksesori", u:"Kucing & Anjing", e:"🥄", h:"Rp 55.000", d:"Mudah dicuci, higienis, dan tidak mudah bergeser saat makan."},
+  {n:"Pasir Kucing Tofu Wangi Lavender 7L", k:"Kebersihan", u:"Kucing", e:"🪣", h:"Rp 62.000", d:"Cepat menggumpal, minim debu, dan aman dibuang ke toilet."},
+  {n:"Sampo Lembut Lidah Buaya 250ml", k:"Kebersihan", u:"Kucing & Anjing", e:"🫧", h:"Rp 48.000", d:"Melembapkan kulit sensitif serta membuat bulu wangi tahan lama."}
+];
+
+const S = [
+  {n:"Mandi Segar", d:"Mandi air hangat dengan sampo lembut, pengeringan menyeluruh, dan sisir rapi.", e:"🛁", h:"Rp 55.000"},
+  {n:"Grooming Lengkap", d:"Mandi segar ditambah cukur rapi area higienis, pembersihan telinga, dan potong kuku.", e:"✂️", h:"Rp 85.000"},
+  {n:"Grooming Anti Kutu & Jamur", d:"Perawatan khusus menggunakan sampo medicated untuk mengatasi kutu dan masalah kulit.", e:"🧴", h:"Rp 95.000"}
+];
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const wa = t => `https://wa.me/${CFG.wa}?text=${encodeURIComponent(t)}`;
+const go = u => {
+  const a = document.createElement("a");
+  a.href = u; a.target = "_blank"; a.rel = "noopener";
+  document.body.appendChild(a); a.click(); a.remove();
+};
+
+let kat = "Semua";
+let hewan = "Semua";
+let cari = "";
+
+const prodCard = p => `
+  <article class="card">
+    <div class="pic" role="img" aria-label="${p.n}">${p.e}</div>
+    <div class="tags">
+      <span class="tag">${p.k}</span>
+      <span class="tag">${p.u}</span>
+    </div>
+    <h3>${p.n}</h3>
+    <p class="desc-sm">${p.d}</p>
+    <p class="price">${p.h}</p>
+    <a class="btn sm" target="_blank" rel="noopener" href="${wa(`Halo Kumo Petshop Jakarta Barat, aku mau pesan / tanya stok produk: ${p.n} (${p.h})`)}">Pesan via WhatsApp</a>
+  </article>`;
+
+const pakCard = (s, isGroomingPage) => `
+  <article class="card">
+    <div class="pic" aria-hidden="true">${s.e}</div>
+    <h3>${s.n}</h3>
+    <p class="desc-sm">${s.d}</p>
+    <p class="price">Mulai ${s.h}</p>
+    ${isGroomingPage 
+      ? `<button type="button" class="btn sm select-pkg" data-pkg="${s.n}">Pilih Paket Ini</button>`
+      : `<a class="btn sm" href="#grooming" data-preselect="${s.n}">Booking Paket Ini</a>`
+    }
+  </article>`;
+
+const KS = ["Semua", "Makanan", "Camilan", "Mainan", "Aksesori", "Kebersihan"];
+const KE = {Makanan:"🍖", Camilan:"🦴", Mainan:"🧸", Aksesori:"🎀", Kebersihan:"🪣"};
+const HEWAN_OPTS = ["Semua", "Kucing", "Anjing"];
+
+function drawProducts() {
+  $("#chips").innerHTML = KS.map(k => `<button class="chip" data-k="${k}" aria-pressed="${k === kat}">${k}</button>`).join("");
+  $$("#chips .chip").forEach(b => b.onclick = () => { kat = b.dataset.k; drawProducts(); });
+
+  $("#petChips").innerHTML = HEWAN_OPTS.map(h => `<button class="chip pet" data-h="${h}" aria-pressed="${h === hewan}">${h === "Semua" ? "🐾 Semua Hewan" : (h === "Kucing" ? "🐱 Kucing" : "🐶 Anjing")}</button>`).join("");
+  $$("#petChips .chip").forEach(b => b.onclick = () => { hewan = b.dataset.h; drawProducts(); });
+
+  const filtered = P.filter(p => {
+    const matchKat = kat === "Semua" || p.k === kat;
+    const matchHewan = hewan === "Semua" || p.u.includes(hewan);
+    const matchCari = !cari || p.n.toLowerCase().includes(cari) || p.d.toLowerCase().includes(cari);
+    return matchKat && matchHewan && matchCari;
+  });
+
+  $("#plist").innerHTML = filtered.length 
+    ? filtered.map(prodCard).join("")
+    : `<div class="empty-state"><h3>Produk tidak ditemukan 🐾</h3><p style="color:var(--muted)">Coba kata kunci lain atau reset filter kategori.</p><button class="btn sm" id="resetFilter">Reset Filter</button></div>`;
+
+  if ($("#resetFilter")) {
+    $("#resetFilter").onclick = () => { kat = "Semua"; hewan = "Semua"; cari = ""; $("#searchInput").value = ""; drawProducts(); };
+  }
+}
+
+// Render Kategori Beranda & Produk Pilihan
+$("#cats").innerHTML = KS.slice(1).map(k => `<button class="tile" data-k="${k}"><span aria-hidden="true">${KE[k]}</span>${k}</button>`).join("");
+$$(".tile").forEach(b => b.onclick = () => { kat = b.dataset.k; drawProducts(); location.hash = "#produk"; });
+$("#featp").innerHTML = P.filter(p => p.f).map(prodCard).join("");
+
+// Render Paket Grooming
+$("#pk1").innerHTML = S.map(s => pakCard(s, false)).join("");
+$("#pk2").innerHTML = S.map(s => pakCard(s, true)).join("");
+$("#pp").innerHTML = S.map(s => `<option value="${s.n}">${s.n} (${s.h})</option>`).join("");
+
+// Interaksi pilih paket otomatis mengisi dropdown form
+document.addEventListener("click", e => {
+  const pre = e.target.closest("[data-preselect]");
+  if (pre) {
+    $("#pp").value = pre.dataset.preselect;
+  }
+  const sel = e.target.closest(".select-pkg");
+  if (sel) {
+    $("#pp").value = sel.dataset.pkg;
+    $("#form-booking-title").scrollIntoView({behavior: "smooth"});
+    $("#nh").focus();
+  }
+});
+
+// Pencarian Real-time
+$("#searchInput").addEventListener("input", e => {
+  cari = e.target.value.trim().toLowerCase();
+  drawProducts();
+});
+
+// Konfigurasi Teks & Tautan
+$$("[data-cfg]").forEach(e => e.textContent = CFG[e.dataset.cfg]);
+$$("[data-cfg-href]").forEach(e => e.href = CFG[e.dataset.cfgHref]);
+$$("[data-wa]").forEach(e => e.href = wa(e.dataset.wa));
+$("#yr").textContent = new Date().getFullYear();
+
+// Set tanggal minimum hari ini pada form booking
+const today = new Date().toISOString().split("T")[0];
+$("#tg").min = today;
+$("#tg").value = today;
+
+// Submit Form Booking & Kontak
+$("#fb").onsubmit = e => {
+  e.preventDefault();
+  const note = $("#catatan").value.trim() ? `\nCatatan: ${$("#catatan").value.trim()}` : "";
+  go(wa(`Halo Kumo Petshop Jakarta Barat, aku mau booking grooming:\n• Jenis Hewan: ${$("#jh").value}\n• Nama Hewan: ${$("#nh").value.trim()}\n• Paket: ${$("#pp").value}\n• Tanggal: ${$("#tg").value}${note}`));
+};
+
+$("#fk").onsubmit = e => {
+  e.preventDefault();
+  go(wa(`Halo Kumo Petshop Jakarta Barat, aku ${$("#kn").value.trim()}.\n\n${$("#kp").value.trim()}`));
+};
+
+// Toggle Tema Terang / Gelap
+const themeBtn = $("#themeBtn");
+const savedTheme = localStorage.getItem("kumo_theme");
+if (savedTheme) {
+  document.documentElement.setAttribute("data-theme", savedTheme);
+  themeBtn.textContent = savedTheme === "dark" ? "☀️" : "🌙";
+}
+themeBtn.onclick = () => {
+  const isDark = document.documentElement.getAttribute("data-theme") === "dark" || 
+    (!document.documentElement.hasAttribute("data-theme") && matchMedia("(prefers-color-scheme:dark)").matches);
+  const next = isDark ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", next);
+  localStorage.setItem("kumo_theme", next);
+  themeBtn.textContent = next === "dark" ? "☀️" : "🌙";
+};
+
+// Navigasi Mobile & Routing Halaman
+$("#burger").onclick = () => {
+  const o = $("#menu").classList.toggle("open");
+  $("#burger").setAttribute("aria-expanded", o);
+  $("#burger").textContent = o ? "✕" : "☰";
+};
+
+const PG = ["beranda", "produk", "grooming", "tentang", "kontak"];
+function route() {
+  const h = PG.includes(location.hash.slice(1)) ? location.hash.slice(1) : "beranda";
+  PG.forEach(id => $("#" + id).hidden = id !== h);
+  $$("nav.menu a:not(.btn)").forEach(a => a.getAttribute("href") === "#" + h ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  $("#menu").classList.remove("open");
+  $("#burger").setAttribute("aria-expanded", "false");
+  $("#burger").textContent = "☰";
+  window.scrollTo(0, 0);
+}
+
+addEventListener("hashchange", route);
+drawProducts();
+route();
+</script>
+</body>
+</html>
